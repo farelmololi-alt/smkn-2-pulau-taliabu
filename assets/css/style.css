@@ -1,0 +1,639 @@
+:root {
+    --spmb-siswa-primary: #0093DD;
+    --spmb-siswa-dark: #007BBE;
+    --spmb-siswa-accent: #F1E440;
+    --spmb-siswa-green: #4C9039;
+    --spmb-admin-dark: #0f172a;
+    --spmb-admin-slate: #1e293b;
+    --spmb-admin-accent: #38bdf8;
+    --spmb-bg: #f3f6fb;
+    --spmb-text-dark: #1F2937;
+}
+
+body {
+    background-color: var(--spmb-bg);
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    color: var(--spmb-text-dark);
+}
+
+/* =====================================================
+   Halaman Login Tunggal & Daftar Akun
+   ===================================================== */
+.auth-body {
+    background:
+        linear-gradient(180deg, rgba(8, 29, 68, 0.16) 0%, rgba(8, 29, 68, 0.28) 100%),
+        url('../img/bg-login.png') center center / cover no-repeat fixed;
+}
+
+.auth-topbar {
+    background: rgba(9, 46, 112, 0.58);
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.22);
+    box-shadow: 0 2px 12px rgba(9, 46, 112, 0.18);
+}
+
+.auth-glass-card {
+    background: rgba(255, 255, 255, 0.32) !important;
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+    border: 1px solid rgba(255, 255, 255, 0.55) !important;
+    box-shadow: 0 20px 45px rgba(8, 25, 60, 0.26) !important;
+    color: #0f172a;
+}
+
+.auth-glass-card h4,
+.auth-glass-card .form-label {
+    color: #0f172a;
+    text-shadow: 0 1px 2px rgba(255, 255, 255, 0.7);
+}
+
+.auth-glass-card .text-muted {
+    color: #1e293b !important;
+    font-weight: 500;
+    text-shadow: 0 1px 2px rgba(255, 255, 255, 0.65);
+}
+
+.auth-glass-card .login-emblem {
+    background: rgba(255, 255, 255, 0.9);
+    border: 1px solid rgba(255, 255, 255, 0.95);
+}
+
+.auth-glass-card .form-control,
+.auth-glass-card .input-group-text,
+.auth-glass-card .btn-outline-secondary {
+    background-color: rgba(255, 255, 255, 0.58);
+    border-color: rgba(255, 255, 255, 0.72);
+    color: #0f172a;
+}
+
+.auth-glass-card .form-control:focus {
+    background-color: rgba(255, 255, 255, 0.86);
+}
+
+.auth-glass-card .btn-outline-primary {
+    background-color: rgba(255, 255, 255, 0.72);
+}
+
+.auth-glass-card .btn-outline-primary:hover {
+    background-color: #0d6efd;
+    color: #ffffff;
+}
+
+.auth-glass-card hr {
+    border-color: rgba(15, 23, 42, 0.2);
+}
+
+.auth-body footer {
+    background: rgba(9, 32, 74, 0.72) !important;
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border-top: 1px solid rgba(255, 255, 255, 0.16) !important;
+    color: rgba(255, 255, 255, 0.85) !important;
+}
+
+.auth-body footer .text-muted {
+    color: rgba(255, 255, 255, 0.85) !important;
+}
+
+.auth-brand-icon,
+.login-emblem {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 0.75rem;
+}
+
+.auth-brand-icon {
+    width: 38px;
+    height: 38px;
+    background: rgba(255, 255, 255, 0.92);
+    padding: 3px;
+    font-size: 1.25rem;
+}
+
+.login-emblem {
+    width: 58px;
+    height: 58px;
+    background: rgba(255, 255, 255, 0.92);
+    padding: 4px;
+    color: #0f56c6;
+    font-size: 1.75rem;
+}
+
+.school-logo-img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+    border-radius: 0.45rem;
+}
+
+/* =====================================================
+   Tema Sidebar & Topbar: CALON SISWA (Biru Bersih Simpel)
+   ===================================================== */
+.theme-siswa {
+    background-color: #f3f6fb;
+}
+
+.theme-siswa .sidebar-spmb {
+    position: relative;
+    overflow: hidden;
+    min-height: 100vh;
+    background: linear-gradient(180deg, var(--spmb-siswa-primary) 0%, var(--spmb-siswa-dark) 100%);
+    color: #ffffff;
+}
+
+.theme-siswa .sidebar-building-bg {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 250px;
+    background: url('../img/gedung-sidebar.jpg') center bottom / cover no-repeat;
+    opacity: 0.9;
+    pointer-events: none;
+    z-index: 0;
+}
+
+.theme-siswa .sidebar-building-bg::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        180deg,
+        #007BBE 0%,
+        rgba(0, 123, 190, 0.9) 26%,
+        rgba(0, 95, 152, 0.52) 68%,
+        rgba(0, 74, 122, 0.82) 100%
+    );
+}
+
+.theme-siswa .sidebar-inner-layer {
+    position: relative;
+    z-index: 2;
+}
+
+.theme-siswa .sidebar-brand-box {
+    text-align: center;
+    padding: 0.75rem 0.5rem 1rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.theme-siswa .school-crest {
+    width: 54px;
+    height: 54px;
+    margin: 0 auto 0.6rem;
+    border-radius: 0.9rem;
+    background: rgba(255, 255, 255, 0.95);
+    border: 2px solid var(--spmb-siswa-accent);
+    padding: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.65rem;
+    color: var(--spmb-siswa-accent);
+}
+
+.theme-siswa .sidebar-spmb .nav-link {
+    color: rgba(255, 255, 255, 0.92);
+    border-radius: 0.6rem;
+    padding: 0.62rem 0.9rem;
+    margin-bottom: 0.25rem;
+    font-weight: 500;
+    font-size: 0.92rem;
+    transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.theme-siswa .sidebar-spmb .nav-link:hover {
+    background-color: rgba(255, 255, 255, 0.16);
+    color: #ffffff;
+}
+
+.theme-siswa .sidebar-spmb .nav-link.active {
+    background-color: var(--spmb-siswa-accent);
+    color: var(--spmb-text-dark);
+    font-weight: 700;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.14);
+}
+
+.theme-siswa .sidebar-logout-link {
+    background-color: rgba(0, 58, 96, 0.45);
+    color: var(--spmb-siswa-accent) !important;
+    font-weight: 600;
+    backdrop-filter: blur(4px);
+}
+
+.theme-siswa .sidebar-logout-link:hover {
+    background-color: rgba(0, 58, 96, 0.75);
+}
+
+/* Banner & Kartu Bento Dashboard Siswa (Bold School Identity + Foto Siswa & Gedung) */
+.siswa-welcome-banner {
+    position: relative;
+    overflow: hidden;
+    background:
+        url('../img/gedung-sekolah.jpg') right center / cover no-repeat;
+    color: #ffffff;
+    border-radius: 1rem;
+    border: none;
+    border-bottom: 4px solid var(--spmb-siswa-accent);
+    min-height: 215px;
+}
+
+.siswa-welcome-banner::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        96deg,
+        rgba(0, 123, 190, 0.96) 0%,
+        rgba(0, 147, 221, 0.88) 43%,
+        rgba(0, 147, 221, 0.42) 70%,
+        rgba(0, 123, 190, 0.16) 100%
+    );
+    z-index: 1;
+}
+
+.siswa-welcome-content {
+    position: relative;
+    z-index: 2;
+}
+
+.hero-ta-badge {
+    background-color: rgba(241, 228, 64, 0.2);
+    color: var(--spmb-siswa-accent);
+    border: 1px solid rgba(241, 228, 64, 0.55);
+    font-weight: 600;
+}
+
+.btn-hero-cta {
+    background-color: var(--spmb-siswa-accent);
+    color: var(--spmb-text-dark);
+    border: none;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.16);
+    transition: transform 0.15s ease, background-color 0.15s ease;
+}
+
+.btn-hero-cta:hover {
+    background-color: #f6eb61;
+    color: var(--spmb-text-dark);
+    transform: translateY(-1px);
+}
+
+.hero-students-wrap {
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-end;
+    height: 100%;
+    padding-top: 0.5rem;
+}
+
+.hero-students-img {
+    display: block;
+    max-height: 225px;
+    width: auto;
+    max-width: 100%;
+    object-fit: contain;
+    filter: drop-shadow(0 8px 18px rgba(0, 0, 0, 0.28));
+}
+
+.bento-card {
+    border: 1px solid #e2e8f0;
+    border-radius: 0.9rem;
+    background: #ffffff;
+    box-shadow: 0 4px 14px rgba(15, 23, 42, 0.04);
+    overflow: hidden;
+}
+
+.bento-header-blue {
+    background: linear-gradient(90deg, var(--spmb-siswa-dark) 0%, var(--spmb-siswa-primary) 100%);
+    color: #ffffff;
+    padding: 0.65rem 1.1rem;
+    font-weight: 600;
+    font-size: 0.95rem;
+}
+
+.info-metric-tile {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 0.75rem;
+    padding: 0.9rem;
+    height: 100%;
+}
+
+.info-metric-icon {
+    width: 38px;
+    height: 38px;
+    border-radius: 0.6rem;
+    background: #e5f5fd;
+    color: var(--spmb-siswa-dark);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.15rem;
+    flex-shrink: 0;
+}
+
+@media (max-width: 767.98px) {
+    .siswa-welcome-banner {
+        min-height: auto;
+    }
+
+    .siswa-welcome-banner::before {
+        background: linear-gradient(
+            180deg,
+            rgba(0, 123, 190, 0.94) 0%,
+            rgba(0, 147, 221, 0.84) 60%,
+            rgba(0, 123, 190, 0.34) 100%
+        );
+    }
+
+    .hero-students-wrap {
+        justify-content: center;
+        padding-top: 0;
+    }
+
+    .hero-students-img {
+        max-height: 175px;
+    }
+}
+
+@media (max-width: 991.98px) {
+    .theme-siswa .sidebar-building-bg {
+        height: 155px;
+    }
+}
+
+.jurusan-mini-card {
+    border-radius: 0.85rem;
+    padding: 1rem;
+    border: 1px solid #e2e8f0;
+    transition: transform 0.18s ease, box-shadow 0.18s ease;
+    height: 100%;
+}
+
+.jurusan-mini-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 18px rgba(15, 23, 42, 0.06);
+}
+
+.jurusan-tone-0 { background: #f3faf5; border-color: #ccead6; }
+.jurusan-tone-1 { background: #fff9f0; border-color: #fde2b8; }
+.jurusan-tone-2 { background: #f2f7ff; border-color: #cfe0fc; }
+
+.jurusan-icon-circle {
+    width: 44px;
+    height: 44px;
+    border-radius: 0.75rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.25rem;
+}
+
+.jurusan-tone-0 .jurusan-icon-circle { background: #e3f3df; color: var(--spmb-siswa-green); }
+.jurusan-tone-1 .jurusan-icon-circle { background: #fef7d1; color: #9a6700; }
+.jurusan-tone-2 .jurusan-icon-circle { background: #e1f3fc; color: var(--spmb-siswa-dark); }
+
+.notice-strip {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-left: 4px solid #f59e0b;
+    border-radius: 0.75rem;
+    padding: 0.85rem 1.1rem;
+}
+
+/* =====================================================
+   Tema Sidebar & Topbar: ADMIN / PANITIA (Dark Slate-Navy)
+   ===================================================== */
+.theme-admin {
+    background-color: #eef2f6;
+}
+
+.theme-admin .sidebar-spmb {
+    min-height: 100vh;
+    background: linear-gradient(180deg, var(--spmb-admin-dark) 0%, var(--spmb-admin-slate) 100%);
+    color: #e2e8f0;
+    border-right: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.theme-admin .sidebar-brand-box {
+    padding: 0.5rem 0.25rem 1rem;
+    border-bottom: 1px solid rgba(148, 163, 184, 0.2);
+}
+
+.theme-admin .sidebar-spmb .nav-link {
+    color: #cbd5e1;
+    border-radius: 0.5rem;
+    padding: 0.62rem 0.85rem;
+    margin-bottom: 0.2rem;
+    font-weight: 500;
+    font-size: 0.9rem;
+    border-left: 3px solid transparent;
+}
+
+.theme-admin .sidebar-spmb .nav-link:hover {
+    background-color: rgba(56, 189, 248, 0.1);
+    color: #ffffff;
+}
+
+.theme-admin .sidebar-spmb .nav-link.active {
+    background-color: rgba(37, 99, 235, 0.28);
+    color: #ffffff;
+    border-left-color: var(--spmb-admin-accent);
+    font-weight: 600;
+}
+
+.theme-admin .topbar-spmb {
+    background-color: #1e293b !important;
+    color: #f8fafc !important;
+    border-bottom: 1px solid #334155 !important;
+}
+
+.theme-admin .topbar-spmb h5,
+.theme-admin .topbar-spmb .text-dark {
+    color: #f8fafc !important;
+}
+
+.theme-admin .topbar-spmb .text-muted {
+    color: #94a3b8 !important;
+}
+
+.admin-control-banner {
+    background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+    color: #f8fafc;
+    border-radius: 0.85rem;
+    padding: 1.25rem 1.5rem;
+    border: 1px solid #334155;
+}
+
+.stat-card {
+    border: 1px solid #e2e8f0;
+    border-radius: 0.75rem;
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+}
+
+.theme-admin .stat-card {
+    border-top: 3px solid #2563eb;
+}
+
+/* =====================================================
+   Galeri Sekolah & Slot Siap Diisi
+   ===================================================== */
+.galeri-thumb {
+    height: 195px;
+    width: 100%;
+    object-fit: cover;
+}
+
+.galeri-slot-card {
+    background: #ffffff;
+    border: 2px dashed #cbd5e1;
+    border-radius: 0.9rem;
+    transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.galeri-slot-card:hover {
+    border-color: var(--spmb-siswa-primary);
+    background-color: #f8fbff;
+}
+
+.galeri-slot-icon {
+    width: 56px;
+    height: 56px;
+    border-radius: 1rem;
+    background: #e5f5fd;
+    color: var(--spmb-siswa-dark);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.65rem;
+}
+
+/* =====================================================
+   Halaman Detail Jurusan (ATPH / APHP / OTKP)
+   ===================================================== */
+.jurusan-hero {
+    position: relative;
+    overflow: hidden;
+    border-radius: 1rem;
+    background: url('../img/gedung-sekolah.jpg') center center / cover no-repeat;
+    color: #ffffff;
+    border-bottom: 4px solid var(--spmb-siswa-accent);
+}
+
+.jurusan-hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        105deg,
+        rgba(0, 123, 190, 0.94) 0%,
+        rgba(0, 147, 221, 0.86) 55%,
+        rgba(0, 100, 160, 0.72) 100%
+    );
+    z-index: 1;
+}
+
+.jurusan-hero-content {
+    position: relative;
+    z-index: 2;
+}
+
+.jurusan-kode-badge {
+    background-color: var(--spmb-siswa-accent);
+    color: var(--spmb-text-dark);
+    font-weight: 700;
+    font-size: 0.9rem;
+}
+
+.jurusan-quota-box {
+    background: rgba(0, 58, 96, 0.55);
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+.pkl-highlight-card {
+    background: #ffffff;
+    border: 1px solid #d5e9f8;
+    border-left: 5px solid var(--spmb-siswa-accent);
+    border-radius: 0.9rem;
+}
+
+.pkl-badge {
+    background-color: #fef7d1;
+    color: #855800;
+    border: 1px solid #f4dc6b;
+    font-weight: 700;
+}
+
+.pkl-item-box {
+    background: #f4faff;
+    border: 1px solid #cfe6f8;
+}
+
+.pkl-item-icon {
+    width: 34px;
+    height: 34px;
+    border-radius: 0.55rem;
+    background: var(--spmb-siswa-primary);
+    color: #ffffff;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.jurusan-cta-section {
+    background: linear-gradient(120deg, var(--spmb-siswa-dark) 0%, var(--spmb-siswa-primary) 100%);
+    color: #ffffff;
+    border-radius: 1rem;
+    border-top: 4px solid var(--spmb-siswa-accent);
+}
+
+/* =====================================================
+   Cetak & PDF
+   ===================================================== */
+.print-sheet {
+    background: #ffffff;
+    border: 1px solid #dee2e6;
+    border-radius: 0.5rem;
+    padding: 2rem;
+}
+
+.kop-surat {
+    border-bottom: 3px double #212529;
+    padding-bottom: 0.75rem;
+    margin-bottom: 1.25rem;
+}
+
+@media print {
+    body {
+        background: #ffffff !important;
+        color: #000000 !important;
+    }
+
+    .no-print,
+    .sidebar-spmb,
+    .topbar-spmb,
+    .navbar,
+    footer {
+        display: none !important;
+    }
+
+    .main-content-spmb {
+        margin: 0 !important;
+        padding: 0 !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        flex: 0 0 100% !important;
+    }
+
+    .print-sheet {
+        border: none !important;
+        box-shadow: none !important;
+        padding: 0 !important;
+    }
+}
